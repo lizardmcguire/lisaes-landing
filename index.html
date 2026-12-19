@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="description" content="Lisa Escudero — Brand &amp; Creative, Communications, Operations.">
-  <meta name="theme-color" content="#3f5e80">
+  <meta name="theme-color" content="#e3f1de">
   <style>
     @font-face {
       font-family: "ES Allianz";
@@ -17,22 +17,22 @@
       font-display: swap;
     }
     :root {
-      --slate: #3f5e80;    /* PEF / Slate */
-      --eggshell: #f9fff6; /* PEF / Eggshell */
+      --bg: #e3f1de;
+      --ink: #222222;
     }
     * { box-sizing: border-box; }
     html, body { height: 100%; }
     body {
       margin: 0;
       min-height: 100vh;
-      background: var(--slate);
-      color: var(--eggshell);
-      font: 24px/1 "ES Allianz", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/24px "ES Allianz", "Helvetica Neue", Helvetica, Arial, sans-serif;
       letter-spacing: 0;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Positions match the Figma frame "lisaes.com/landing" (1280 × 803) */
+    /* Positions match the Figma frame "lisaes.com/landing" (1280 x 803) */
     main {
       position: relative;
       min-height: 100vh;
@@ -40,12 +40,11 @@
       display: flex;
       align-items: baseline;
     }
-    .name    { margin-left: calc(79 / 1280 * 100vw); width: calc((389 - 79) / 1280 * 100vw); }
+    .name    { margin-left: calc(123 / 1280 * 100vw); width: calc((375 - 123) / 1280 * 100vw); }
     .areas   { margin: 0; }
 
     @media (max-width: 700px) {
-      body { font-size: 22px; }
-      main { flex-direction: column; gap: 14px; padding: 28vh 24px 0; }
+      main { flex-direction: column; gap: 4px; padding: 28vh 24px 0; }
       .name, .areas { margin-left: 0; width: auto; }
     }
   </style>
